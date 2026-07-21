@@ -83,7 +83,7 @@ def main():
         else:
             DirectoryName = sys.argv[1]
 
-            schedule.every(5).seconds.do(ExtensionSeprate , sys.argv[1])
+            schedule.every(2).minutes.do(ExtensionSeprate , sys.argv[1])
             print(" Directory Name is :",DirectoryName)
 
             while(True):
